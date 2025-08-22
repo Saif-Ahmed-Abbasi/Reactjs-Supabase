@@ -1,0 +1,27 @@
+.profile-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 10px;
+  background: #f4f4f4;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.profile-container h2 {
+  margin-bottom: 15px;
+}
+
+.profile-container button {
+  margin-top: 20px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  background: #ff6600;
+  color: white;
+  cursor: pointer;
+}
+
+.profile-container button:hover {
+  background: #e05500;
+}
